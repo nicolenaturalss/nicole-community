@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfbf6">
+  <title data-en="Nicole Naturals | Longevity and quality of life">Nicole Naturals | Долголетие и качество жизни</title>
+  <meta name="description" content="Личный журнал Николь о долголетии и качестве жизни. Идеи для прогулок, заметки о сне и повседневных привычках, простые рецепты на каждый день." data-en-content="Nicole’s personal journal on longevity and quality of life. Explore ideas for walks, notes on sleep and everyday habits, and simple plant-based recipes.">
+  <link rel="icon" type="image/svg+xml" href="assets/sprig.svg">
+  <script>
+    const params = new URLSearchParams(location.search);
+    const languageKey = 'nicole-naturals.language';
+    let initialLanguage = params.get('lang');
+    if (!['ru', 'en'].includes(initialLanguage)) {
+      try { initialLanguage = localStorage.getItem(languageKey); } catch {}
+    }
+    document.documentElement.lang = initialLanguage === 'en' ? 'en' : 'ru';
+    document.documentElement.classList.toggle('orchard', params.get('film') !== 'morning');
+  </script>
+  <link rel="stylesheet" href="style.css?v=pantry">
+  <script defer src="recipes.js?v=nicole"></script>
+  <script defer src="recipes-en.js?v=nicole"></script>
+  <script defer src="site.js?v=plates1"></script>
+  <script defer src="splash.js?v=flight"></script>
+  <script defer src="hero-hit.js?v=nicole"></script>
+  <script defer src="flight.js?v=nicole"></script>
+</head>
+<body id="home">
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="instagram" viewBox="0 0 24 24">
+      <rect x="2.25" y="2.25" width="19.5" height="19.5" rx="5.6"/>
+      <circle cx="12" cy="12" r="4.65"/><circle cx="17.95" cy="6.1" r="1.26" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 22V2m-7 7 7-7 7 7"/></symbol>
+    <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5.2 21V4A1.8 1.8 0 0 1 7 2.2h10A1.8 1.8 0 0 1 18.8 4v17L12 16.65Z"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.7V12l3.3 2"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="sun" viewBox="0 0 44 31">
+      <path d="M1 22q20-1 42 0M9 26q9-.4 19-.2M20 30l15-.5M11.5 21.7a10.5 10.5 0 1 1 21 0M22 1v6M13.5 3l2.2 5M6.5 8.4l4 3.4M2 14.6l5.8 1.9M30.1 3l-2 5M37 8l-3.7 3.6M41.6 14.6l-5.5 1.9"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#day" data-en="Skip to journal">К журналу</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="Nicole Naturals — на главную" data-en-label="Nicole Naturals home">
+        <img src="assets/sprig.svg" width="42" height="47" alt=""><span>Nicole <i>Naturals</i></span>
+      </a>
+      <nav id="nav" aria-label="Основное меню" data-en-label="Main navigation">
+        <a href="#home" aria-current="location" data-en="Home">Главная</a>
+        <a href="#day" data-en="Journal">Журнал</a>
+        <a href="#recipes" data-en="Recipes">Рецепты</a>
+        <a href="ingredients.html" data-guide data-en="Ingredients">Продукты</a>
+        <a href="#about" data-en="Meet Nicole">О Николь</a>
+      </nav>
+      <div class="top-actions">
+        <button type="button" class="language-toggle" aria-label="Переключить на английский" title="Переключить на английский" hidden>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9.5"/>
+            <ellipse cx="12" cy="12" rx="4.3" ry="9.5"/>
+            <path d="M2.5 12h19M4.6 6.2C8.4 8.3 15.6 8.3 19.4 6.2M4.6 17.8C8.4 15.7 15.6 15.7 19.4 17.8"/>
+          </svg>
+          <span aria-hidden="true">EN</span>
+        </button>
+        <a class="ig ig-top" href="https://www.instagram.com/nicolenaturalss/" target="_blank" rel="noopener noreferrer" aria-label="@nicolenaturalss в Instagram, открыть в новой вкладке" data-en-label="@nicolenaturalss on Instagram, opens in a new tab">
+          <svg class="icon"><use href="#instagram"/></svg><span>@nicolenaturalss</span><svg class="icon outward"><use href="#ne"/></svg>
+        </a>
+        <button class="menu" aria-label="Открыть меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="fruit-flight" aria-hidden="true" hidden></div>
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-art">
+        <picture>
+          <source media="(max-width: 760px) and (orientation: portrait), (max-aspect-ratio: 4/5)" srcset="assets/photos/citrus-mobile-poster.webp?v=garden">
+          <img src="assets/photos/citrus-poster.webp?v=garden" alt="Дольки цитрусов, голубика, красная смородина и пучки сельдерея в солнечном свете" width="1920" height="1080" fetchpriority="high">
+        </picture>
+        <video id="morning" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1"></video>
+        <button class="pick-launch" type="button" aria-label="Рецепты по ингредиенту" data-en-label="Browse recipes by ingredient" aria-haspopup="dialog" aria-controls="ingredient-picker">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 11a6 6 0 1 1 7-7M3.3 14.5A9 9 0 1 1 15 2.5" opacity=".8"/>
+            <path d="m9 9 12.5 5.2-5.3 2-2 5.3Z"/>
+          </svg>
+          <span data-en="Find a recipe">Найти рецепт</span>
+        </button>
+        <button class="film-switch" type="button" aria-controls="morning" hidden>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path class="cube" d="M12 2 21 7v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/>
+            <path class="change" d="M3 9a7 7 0 0 1 7-6h10m-4-2 4 2-3 4M21 15a7 7 0 0 1-7 6H4m3-4-3 4 4 2"/>
+          </svg>
+          <span>Сменить ролик</span>
+        </button>
+        <button class="film-toggle" type="button" aria-controls="morning" aria-label="Воспроизвести видео" title="Воспроизвести видео" hidden>
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <circle class="track" cx="24" cy="24" r="21.5"/>
+            <circle class="elapsed" cx="24" cy="24" r="21.5" pathLength="1" transform="rotate(-90 24 24)"/>
+            <path class="play-icon" d="M19 15.7v16.6L32.5 24z"/>
+            <path class="pause-icon" d="M17.8 16.8h4.1v14.4h-4.1zm8.3 0h4.1v14.4h-4.1z"/>
+          </svg>
+        </button>
+        <button class="note" data-recipe="celery" aria-label="Открыть рецепт сока из сельдерея" data-en-label="View celery juice recipe" aria-haspopup="dialog">
+          <span data-en="celery juice">сок сельдерея</span>
+          <svg viewBox="0 0 110 58" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" aria-hidden="true">
+            <path d="M107 4C97 36 58 57 7 43m14-9L5 42q7 8 15 13"/>
+          </svg>
+        </button>
+      </div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#sun"/></svg><span data-en="Longevity &amp; quality of life">Долголетие и качество жизни</span></p>
+          <h1 id="headline"><span data-en="Live long.">Жить долго.</span><br><em data-en="Live well.">Жить хорошо.</em></h1>
+          <p class="intro" data-en="I’m Nicole. I write about sleep, walks, food and the little habits worth keeping for years to come.">Я Николь. Пишу о сне, прогулках, еде и маленьких привычках, которые хочется сохранить на годы.</p>
+          <div class="hero-actions">
+            <a class="button" href="#day"><span data-en="Explore the journal">Открыть журнал</span><svg class="icon" aria-hidden="true"><use href="#right"/></svg></a>
+            <a class="quiet-link" href="#about" data-en="Meet Nicole">О Николь</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="day" class="wrap journal" aria-labelledby="day-title">
+      <div class="journal-photo" aria-hidden="true">
+        <img id="photo-walk" class="active" src="assets/photos/day-walk.webp" alt="" width="626" height="626" loading="lazy">
+        <img id="photo-sleep" src="assets/photos/day-sleep.webp" alt="" width="626" height="626" loading="lazy">
+        <img id="photo-habit" src="assets/photos/day-habit.webp" alt="" width="626" height="626" loading="lazy">
+        <img id="photo-food" src="assets/photos/day-food.webp" alt="" width="626" height="626" loading="lazy">
+      </div>
+      <div class="journal-copy">
+        <p class="eyebrow" data-en="Nicole’s journal">Журнал Николь</p>
+        <h2 id="day-title"><span data-en="How are you">Как вы</span> <em data-en="today?">сегодня?</em></h2>
+        <p class="journal-invite" data-en="Pick a topic and I’ll share one thing to try today.">Выберите тему, и я предложу одну идею на день.</p>
+        <div class="topics" role="group" aria-label="Выберите тему журнала" data-en-label="Choose a journal topic">
+          <button type="button" data-topic="walk" aria-controls="entry-walk" aria-pressed="true" data-en="Walks">Прогулки</button>
+          <button type="button" data-topic="sleep" aria-controls="entry-sleep" aria-pressed="false" data-en="Sleep">Сон</button>
+          <button type="button" data-topic="habit" aria-controls="entry-habit" aria-pressed="false" data-en="Me time">Для себя</button>
+          <button type="button" data-topic="food" aria-controls="entry-food" aria-pressed="false" data-en="Food">Еда</button>
+        </div>
+        <div class="entries" aria-live="polite" aria-atomic="true">
+          <article id="entry-walk">
+            <h3 data-en="Take the long way home">Домой другой дорогой</h3>
+            <p data-en="On your way home, turn one street earlier than usual. Look for something you’d like to show a friend. A shady bench, a bright blue door, a tree in bloom.">По пути домой сверните на одну улицу раньше. Найдите что-нибудь, что захочется показать другу. Скамейку в тени, ярко-синюю дверь или дерево в цвету.</p>
+          </article>
+          <article id="entry-sleep" hidden>
+            <h3 data-en="What can wait until morning?">Что подождёт до утра?</h3>
+            <p data-en="If tomorrow’s plans are still on your mind at bedtime, put a notebook by the bed. Write down the one thing you’d like to start with in the morning. Then close the notebook.">Если перед сном вы всё ещё мысленно планируете завтрашний день, оставьте у кровати блокнот. Запишите одно дело, с которого хотите начать утро. И закройте блокнот.</p>
+          </article>
+          <article id="entry-habit" hidden>
+            <h3 data-en="A page with your tea">Одна страница за чаем</h3>
+            <p data-en="Leave a book you’ve been meaning to read beside your favorite mug. Next time you make tea, read a page while it brews. If the tea goes cold, you’ve probably found a good book.">Положите рядом с любимой чашкой книгу, до которой всё никак не доходят руки. Пока заваривается чай, прочитайте одну страницу. Если чай остынет, похоже, книга хорошая.</p>
+          </article>
+          <article id="entry-food" hidden>
+            <h3 data-en="One orange, two ways">Один апельсин на весь салат</h3>
+            <p data-en="Slice an orange over a bowl to catch the juice. Whisk the juice with olive oil for a dressing. Add the slices to a handful of greens and some avocado.">Нарежьте апельсин над миской, чтобы собрать сок. Смешайте его с оливковым маслом для заправки. Дольки добавьте к зелени и кусочкам авокадо.</p>
+            <a href="#recipes" class="quiet-link" data-en="More recipes">Ещё рецепты</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="recipes" class="wrap catalog" aria-labelledby="catalog-title">
+      <div class="catalog-head">
+        <div class="catalog-cover">
+          <div class="catalog-picture" aria-hidden="true">
+            <img src="assets/photos/berry-splash.webp" alt="" width="2172" height="724" loading="lazy">
+            <canvas aria-hidden="true"></canvas>
+          </div>
+          <h2 id="catalog-title"><span data-en="Everyday">Рецепты</span> <em data-en="recipes">на каждый день</em></h2>
+        </div>
+        <div class="filters" role="group" aria-label="Категории рецептов" data-en-label="Recipe categories">
+          <button type="button" data-filter="Все" data-en="All" aria-pressed="true">Все</button>
+          <button type="button" data-filter="Соки" data-en="Juices" aria-pressed="false">Соки</button>
+          <button type="button" data-filter="Смузи" data-en="Smoothies" aria-pressed="false">Смузи</button>
+          <button type="button" data-filter="Салаты" data-en="Salads" aria-pressed="false">Салаты</button>
+          <button type="button" data-filter="Горячее" data-en="Hot dishes" aria-pressed="false">Горячее</button>
+          <button type="button" data-filter="saved" class="saved-filter" aria-pressed="false" title="Сохранённые рецепты" data-en-title="Saved recipes"><svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg><span data-en="Saved">Избранное</span><span class="saved-count" hidden></span></button>
+        </div>
+      </div>
+      <noscript>Включите JavaScript в браузере, чтобы открыть рецепты и сохранять их в закладках. <span lang="en">Enable JavaScript to view and save recipes.</span></noscript>
+      <p class="sr-only" aria-live="polite" id="results"></p>
+      <div id="grid" class="grid"></div>
+      <a class="guide-link" href="ingredients.html?view=recipes" data-guide="recipes">
+        <img src="assets/sprig.svg" width="25" height="28" alt="">
+        <span data-en="Browse 280 recipes by photo">Смотреть 280 рецептов с фото</span>
+        <svg class="icon" aria-hidden="true"><use href="#right"/></svg>
+      </a>
+      <div class="empty" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>
+        <h3 data-en="No saved recipes yet">В избранном пока пусто</h3>
+        <p data-en="Tap the bookmark on a photo to save the recipe in this browser.">Нажмите на закладку на фото, чтобы сохранить рецепт в этом браузере.</p>
+        <button class="quiet-link" type="button" data-show-all data-en="Browse all recipes">Все рецепты</button>
+      </div>
+    </section>
+
+    <section id="start" class="first-steps" aria-labelledby="start-title">
+      <div class="wrap split">
+        <div class="choice-scene">
+          <button type="button" class="dish-preview" aria-haspopup="dialog" data-recipe="blueberry" aria-label="Открыть рецепт черничного смузи">
+            <span class="dish-photo active"></span><span class="dish-photo"></span><span class="dish-photo"></span>
+          </button>
+          <div class="scene-controls">
+            <button type="button" class="previous" aria-label="Предыдущее блюдо" data-en-label="Previous dish"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+            <span class="scene-count" aria-hidden="true">1 / 3</span>
+            <button type="button" class="next" aria-label="Следующее блюдо" data-en-label="Next dish"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+          </div>
+          <span class="sr-only" aria-live="polite" id="shown-dish"></span>
+        </div>
+        <div class="suggestions">
+          <h2 id="start-title"><span data-en="What should">Что</span> <em data-en="I make?">приготовить?</em></h2>
+          <p data-en="What are you in the mood for?">Чего хочется прямо сейчас?</p>
+          <div id="choices"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap about" id="about" aria-labelledby="about-title">
+      <div class="about-picture" aria-hidden="true"></div>
+      <img src="assets/sprig.svg" width="46" height="52" alt="" loading="lazy">
+      <h2 id="about-title"><span data-en="Hi, I’m">Привет, я</span> <em data-en="Nicole">Николь</em></h2>
+      <p data-en="When I think about growing older, I picture the things I’d still love to do in twenty years. Walk to the sea, cook for friends, stay up a little later for one more chapter. That’s where this journal begins.">Когда я думаю о долголетии, то представляю, что мне хочется делать и через двадцать лет. Ходить пешком к морю, готовить для друзей, читать перед сном ещё одну главу. С этого и начинается мой журнал.</p>
+      <p><span data-en="What would you love to keep doing? Tell me on Instagram">А что хочется сохранить вам? Напишите мне в Instagram</span> <strong>@nicolenaturalss</strong>.</p>
+      <a href="https://www.instagram.com/nicolenaturalss/" class="button ig" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" aria-hidden="true"><use href="#instagram"/></svg><span data-en="Find me on Instagram">Мой Instagram</span><svg class="icon outward" aria-hidden="true"><use href="#ne"/></svg>
+      </a>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <span>© Nicole Naturals</span>
+      <p data-en="Nicole’s journal on longevity and quality of life">Журнал Николь о долголетии и качестве жизни</p>
+      <a href="#home"><span data-en="Back to top">Наверх</span><svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog id="recipe" aria-labelledby="dish-name">
+    <div class="dialog-body">
+      <div class="modal-controls">
+        <button type="button" class="round save" aria-label="Сохранить рецепт" data-en-label="Save recipe" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg></button>
+        <button type="button" class="round close" aria-label="Закрыть рецепт" data-en-label="Close recipe" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div id="recipe-content"></div>
+    </div>
+  </dialog>
+  <dialog id="ingredient-picker" aria-labelledby="pick-title">
+    <div class="dialog-body">
+      <div class="pick-tools">
+        <button type="button" class="pick-all"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg><span data-en="All ingredients">Все ингредиенты</span></button>
+        <button type="button" class="round pick-close" aria-label="Закрыть подборку" data-en-label="Close recipe selection" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="pick-content">
+        <div class="pick-heading">
+          <div>
+            <p class="category" id="pick-count"></p>
+            <h2 id="pick-title" tabindex="-1"></h2>
+          </div>
+          <span class="pick-portrait" aria-hidden="true"></span>
+        </div>
+        <p class="pick-note" data-en="Pick an ingredient below or tap one as it flies by.">Выберите продукт из списка или нажмите на него в полёте.</p>
+        <div id="pick-items"></div>
+      </div>
+    </div>
+  </dialog>
+  <div id="pick-hint" hidden aria-hidden="true"></div>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

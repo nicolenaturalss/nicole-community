@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfbf6">
+  <title data-en="Ingredient guide | Nicole Naturals">Гид по продуктам | Nicole Naturals</title>
+  <meta name="description" content="Гид Николь по 337 продуктам и растениям с иллюстрациями, заметками о пищевой ценности, сочетаниями и рецептами." data-en-content="Explore Nicole’s illustrated guide to 337 foods and plants, with nutrition notes, flavor pairings and recipes.">
+  <link rel="icon" type="image/svg+xml" href="assets/sprig.svg">
+  <link rel="stylesheet" href="style.css?v=pantry">
+  <link rel="stylesheet" href="ingredients.css?v=plates1">
+  <link rel="preload" href="assets/photos/pantry-atlas.webp" as="image">
+  <script defer src="ingredients-data.js?v=1"></script>
+  <script defer src="ingredient-notes.js?v=portraits2"></script>
+  <script defer src="kitchen-book.js?v=kitchen1"></script>
+  <script defer src="recipes.js?v=nicole"></script>
+  <script defer src="recipes-en.js?v=nicole"></script>
+  <script defer src="ingredients.js?v=plates1"></script>
+</head>
+<body class="pantry" id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="instagram" viewBox="0 0 24 24">
+      <rect x="2.25" y="2.25" width="19.5" height="19.5" rx="5.6"/>
+      <circle cx="12" cy="12" r="4.65"/><circle cx="17.95" cy="6.1" r="1.26" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 22V2m-7 7 7-7 7 7"/></symbol>
+    <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5.2 21V4A1.8 1.8 0 0 1 7 2.2h10A1.8 1.8 0 0 1 18.8 4v17L12 16.65Z"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.7V12l3.3 2"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="sun" viewBox="0 0 44 31">
+      <path d="M1 22q20-1 42 0M9 26q9-.4 19-.2M20 30l15-.5M11.5 21.7a10.5 10.5 0 1 1 21 0M22 1v6M13.5 3l2.2 5M6.5 8.4l4 3.4M2 14.6l5.8 1.9M30.1 3l-2 5M37 8l-3.7 3.6M41.6 14.6l-5.5 1.9"/>
+    </symbol>
+    <symbol id="lookup" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5.5 5.5"/></symbol>
+    <symbol id="dish" viewBox="0 0 24 24"><path d="M3 16a9 9 0 0 1 18 0ZM2 19h20M12 7V4M10 4h4"/></symbol>
+  </svg>
+  <a class="skip" href="#directory" data-en="Skip to ingredients">К продуктам</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="index.html#home" data-home="home" aria-label="Nicole Naturals — на главную" data-en-label="Nicole Naturals home">
+        <img src="assets/sprig.svg" width="42" height="47" alt=""><span>Nicole <i>Naturals</i></span>
+      </a>
+      <nav id="nav" aria-label="Основное меню" data-en-label="Main navigation">
+        <a href="index.html#home" data-home="home" data-en="Home">Главная</a>
+        <a href="index.html#day" data-home="day" data-en="Journal">Журнал</a>
+        <a href="index.html#recipes" data-home="recipes" data-en="Recipes">Рецепты</a>
+        <a href="#top" id="nav-ingredients" aria-current="page" data-en="Ingredients">Продукты</a>
+        <a href="index.html#about" data-home="about" data-en="Meet Nicole">О Николь</a>
+      </nav>
+      <div class="top-actions">
+        <button type="button" class="language-toggle" aria-label="Переключить на английский" title="Переключить на английский" hidden>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9.5"/>
+            <ellipse cx="12" cy="12" rx="4.3" ry="9.5"/>
+            <path d="M2.5 12h19M4.6 6.2C8.4 8.3 15.6 8.3 19.4 6.2M4.6 17.8C8.4 15.7 15.6 15.7 19.4 17.8"/>
+          </svg>
+          <span aria-hidden="true">EN</span>
+        </button>
+        <a class="ig ig-top" href="https://www.instagram.com/nicolenaturalss/" target="_blank" rel="noopener noreferrer" aria-label="@nicolenaturalss в Instagram, открыть в новой вкладке" data-en-label="@nicolenaturalss on Instagram, opens in a new tab">
+          <svg class="icon"><use href="#instagram"/></svg><span>@nicolenaturalss</span><svg class="icon outward"><use href="#ne"/></svg>
+        </a>
+        <button class="menu" aria-label="Открыть меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="pantry-cover" aria-labelledby="guide-title">
+      <div class="table-photo" aria-hidden="true"></div>
+      <div class="pantry-lead">
+        <p class="byline"><span data-en="Nicole’s kitchen">На кухне с Николь</span></p>
+        <h1 id="guide-title"><span data-en="Ingredient">Гид по</span> <em data-en="guide">продуктам</em></h1>
+        <form class="lookup" role="search">
+          <svg class="icon" aria-hidden="true"><use href="#lookup"/></svg>
+          <input type="search" id="query" autocomplete="off" maxlength="90" enterkeyhint="search" aria-label="Поиск по названию на русском или английском" data-en-label="Search by name in English or Russian" placeholder="Поиск по 337 продуктам" data-en-placeholder="Search 337 ingredients">
+          <button type="button" class="erase" id="erase" hidden aria-label="Очистить поиск" data-en-label="Clear search"><svg class="icon"><use href="#close"/></svg></button>
+          <button class="submit" type="submit" aria-label="Показать результаты" data-en-label="Show results"><svg class="icon" aria-hidden="true"><use href="#right"/></svg></button>
+        </form>
+        <div class="examples"><span data-en="Try">Например</span><button data-try="P194" data-en="Celery">Сельдерей</button><button data-try="P126" data-en="Mango">Манго</button><button data-try="P306" data-en="Mint">Мята</button></div>
+        <div class="view-switch" role="group" aria-label="Режим просмотра" data-en-label="Browse by">
+          <a id="foods-view" href="ingredients.html" aria-current="page"><span data-en="Ingredients">Продукты</span> 337</a>
+          <a id="dishes-view" href="ingredients.html?view=recipes"><svg class="icon" aria-hidden="true"><use href="#dish"/></svg><span data-en="Recipes">Рецепты</span> 280</a>
+        </div>
+        <noscript>Для поиска включите JavaScript. Please enable JavaScript to search.</noscript>
+      </div>
+    </section>
+    <section class="wrap shelf" aria-label="Категории" data-en-label="Categories">
+      <button class="spin prev" type="button" aria-controls="rail" aria-label="Предыдущие категории" data-en-label="Previous categories"><svg class="icon"><use href="#chevron"/></svg></button>
+      <div id="rail" class="shelf-list"></div>
+      <button class="spin next" type="button" aria-controls="rail" aria-label="Следующие категории" data-en-label="Next categories"><svg class="icon"><use href="#chevron"/></svg></button>
+    </section>
+    <section class="wrap directory" id="directory" aria-labelledby="section-title" tabindex="-1">
+      <div class="directory-head">
+        <div class="directory-title"><h2 id="section-title">Все продукты</h2><span class="matches" aria-live="polite" aria-atomic="true"></span></div>
+        <div class="directory-actions">
+          <button id="hasRecipes" role="switch" aria-checked="false"><span class="switch"></span><span data-en="Used in recipes">Есть в рецептах</span></button>
+          <button id="onlySaved" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg><span data-en="Saved">Избранное</span><span class="number" hidden></span></button>
+        </div>
+      </div>
+      <div id="letters" role="group" aria-label="Алфавит" data-en-label="Alphabet"></div>
+      <div id="pantry-list"></div>
+      <div id="nothing" hidden>
+        <div class="etching tile14" aria-hidden="true"></div>
+        <h3></h3><p></p>
+        <button class="quiet-link" id="reset" data-en="Browse all ingredients">Показать все продукты</button>
+      </div>
+      <button id="show-more" hidden class="pantry-more"></button>
+      <p class="pantry-note" data-en="This guide covers nutrition and culinary uses. Some plants are unsafe to eat. The images are AI-generated illustrations and cannot be used to identify wild plants.">В гиде собраны сведения о составе продуктов и их применении на кухне. Некоторые растения опасны при употреблении в пищу. Иллюстрации созданы с помощью ИИ и не подходят для определения дикорастущих видов.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <span>© Nicole Naturals</span>
+      <p data-en="Nicole’s journal on longevity and quality of life">Журнал Николь о долголетии и качестве жизни</p>
+      <a href="#top"><span data-en="Back to top">Наверх</span><svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog id="item" aria-labelledby="item-title">
+    <div class="dialog-body">
+      <div class="modal-controls">
+        <button class="round trail" type="button" aria-label="Вернуться к продукту" data-en-label="Previous ingredient" hidden><svg class="icon"><use href="#right"/></svg></button>
+        <button class="round item-language" type="button" aria-label="Переключить на английский" data-en-label="Switch to Russian"><span data-en="RU">EN</span></button>
+        <button class="round mark" type="button"><svg class="icon"><use href="#bookmark"/></svg></button>
+        <button class="round dismiss" type="button" aria-label="Закрыть" data-en-label="Close" autofocus><svg class="icon"><use href="#close"/></svg></button>
+      </div>
+      <div id="item-body"></div>
+    </div>
+  </dialog>
+  <div class="sr-only" role="status" id="announcement"></div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# Local working files and exports
+/design/
+/outputs/
+*.zip
+*.sqlite
+*.sqlite3
+*.xlsx
+
+# Local settings and caches
+.DS_Store
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
