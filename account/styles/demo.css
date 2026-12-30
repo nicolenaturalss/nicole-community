@@ -1,0 +1,152 @@
+/* This bar is for navigating the three examples, outside the customer area. */
+:root {
+  color-scheme: light dark;
+  --canvas: #f1f0e9;
+  --paper: #fffefa;
+  --text: #46503e;
+  --muted: #606956;
+  --accent: #405b31;
+  --line: #ddded2;
+  --contrast: #fffefa;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #151814;
+    --paper: #252b23;
+    --text: #ebeede;
+    --muted: #c0c7b9;
+    --accent: #c2d7a3;
+    --line: #363d33;
+    --contrast: #1c281a;
+  }
+}
+body {
+  margin: 0 auto;
+  max-width: 1152px;
+  padding: 0 clamp(16px, 3vw, 48px) 18px;
+  background: var(--canvas);
+  color: var(--text);
+  font:
+    500 14px/1.5 nnSans,
+    system-ui,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.demo {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 12px;
+  align-items: center;
+  padding: 18px 4px;
+}
+.demo-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.demo-title:before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #c88046;
+}
+.demo nav {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+}
+.demo nav a,
+.demo button {
+  font:
+    650 13px/1.25 nnSans,
+    system-ui,
+    sans-serif;
+  color: inherit;
+  background: none;
+  cursor: pointer;
+  min-height: 36px;
+  border: 0;
+  text-decoration: none;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  padding: 0 17px;
+  text-align: center;
+}
+.demo nav a {
+  border-radius: 20px;
+  white-space: nowrap;
+}
+.demo nav a[aria-current="page"] {
+  background: var(--accent);
+  color: var(--contrast);
+}
+.demo nav a:not([aria-current]):hover {
+  background: var(--canvas);
+}
+.demo button {
+  justify-self: end;
+  padding: 0 5px;
+}
+.demo button svg {
+  width: 17px;
+  height: 17px;
+}
+.demo button:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#nicole .nn-board:focus {
+  outline: none;
+}
+#nicole .nn-shell {
+  box-shadow: 0 12px 40px -25px rgba(22, 31, 20, 0.17);
+}
+footer {
+  margin: 16px 0 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  text-wrap: balance;
+}
+@media (max-width: 760px) {
+  body {
+    padding-inline: 10px;
+  }
+  .demo {
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    padding: 6px 6px 13px;
+  }
+  .demo nav {
+    grid-column: 1/-1;
+    grid-row: 2;
+    justify-self: center;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .demo nav a {
+    font-size: clamp(11.5px, 3.3vw, 13px);
+    padding-inline: clamp(7px, 2.4vw, 16px);
+    min-height: 38px;
+    white-space: normal;
+  }
+  .demo button {
+    font-size: 12px;
+  }
+}
+@media (pointer: coarse) {
+  .demo nav a,
+  .demo button {
+    min-height: 44px;
+  }
+}

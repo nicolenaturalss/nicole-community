@@ -23,6 +23,13 @@ PUBLIC.add('/assets/photos/citrus-mobile-poster.webp')
 PUBLIC.add('/hero-hit.js')
 PUBLIC.update({'/ingredients.html', '/ingredients.css', '/ingredients.js', '/ingredients-data.js'})
 PUBLIC.update({'/ingredient-notes.js','/kitchen-book.js'})
+PUBLIC.update({
+    '/account', '/account/', '/account/index.html',
+    '/account/styles/base.css', '/account/styles/club.css',
+    '/account/styles/personal.css', '/account/styles/demo.css',
+    '/account/src/ui.js', '/account/src/start.js', '/account/src/club.js',
+    '/account/src/personal.js', '/account/src/app.js',
+})
 PUBLIC.update('/assets/ingredients/' + photo.name for photo in (ROOT / 'assets/ingredients').glob('P[0-9][0-9][0-9].webp'))
 PUBLIC.update(
     '/' + str(file.relative_to(ROOT))

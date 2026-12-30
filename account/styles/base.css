@@ -1,0 +1,1163 @@
+@font-face {
+  font-family: nnBook;
+  src: url("../../assets/fonts/cormorant-latin-normal.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: nnBook;
+  src: url("../../assets/fonts/cormorant-cyrillic-normal.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+  unicode-range: U+0400-052F;
+}
+@font-face {
+  font-family: nnBook;
+  src: url("../../assets/fonts/cormorant-latin-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: nnBook;
+  src: url("../../assets/fonts/cormorant-cyrillic-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+  unicode-range: U+0400-052F;
+}
+@font-face {
+  font-family: nnSans;
+  src: url("../../assets/fonts/manrope-latin.woff2") format("woff2");
+  font-weight: 300 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: nnSans;
+  src: url("../../assets/fonts/manrope-cyrillic.woff2") format("woff2");
+  font-weight: 300 800;
+  font-display: swap;
+  unicode-range: U+0400-052F;
+}
+#nicole {
+  color-scheme: light dark;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  -webkit-text-size-adjust: 100%;
+  --field: #fdfcf8;
+  --paper: #f7f6ef;
+  --pure: #fffefa;
+  --ink: #273625;
+  --copy: #485043;
+  --quiet: #656b5f;
+  --pine: #405b31;
+  --onpine: #fffef9;
+  --sage: #edf2e4;
+  --linen: #fbefe1;
+  --selected: #e4ead9;
+  --spice: #96542d;
+  --gold: #f9e3ca;
+  --hair: #e8e7dd;
+  --edge: #dedfd1;
+  --book: nnBook, "Iowan Old Style", Georgia, serif;
+  --sans: nnSans, system-ui, sans-serif;
+  --hero: url("../../assets/photos/hero.webp");
+  --berry: url("../../assets/photos/blueberry.webp");
+  --r: 20px;
+  container-type: inline-size;
+  color: var(--ink);
+  font: 500 14px/1.5 var(--sans);
+  text-align: left;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+@media (prefers-color-scheme: dark) {
+  #nicole {
+    --field: #20231f;
+    --paper: #272c26;
+    --pure: #30362c;
+    --ink: #f5f4e8;
+    --copy: #dedfce;
+    --quiet: #c2c7ba;
+    --pine: #c2d7a3;
+    --onpine: #1c281a;
+    --sage: #323e2b;
+    --linen: #433326;
+    --selected: #414f36;
+    --spice: #f9c88d;
+    --gold: #63432c;
+    --hair: #394336;
+    --edge: #485343;
+  }
+}
+
+#nicole,
+#nicole *,
+#nicole *::before,
+#nicole *::after {
+  box-sizing: border-box;
+}
+#nicole :is(button:enabled, label:has(input:enabled), input[type="checkbox"], input[type="radio"]) {
+  cursor: pointer;
+}
+#nicole button:disabled {
+  cursor: not-allowed;
+}
+#nicole [hidden] {
+  display: none !important;
+}
+#nicole :is(button, input, textarea) {
+  font-family: inherit;
+}
+#nicole button {
+  appearance: none;
+}
+#nicole :is(h1, h2, h3, p, ul, li, fieldset) {
+  margin: 0;
+  padding: 0;
+  letter-spacing: normal;
+  color: inherit;
+}
+#nicole :is(h1, h2, h3) {
+  font-family: var(--book);
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+}
+#nicole h1 {
+  font-size: clamp(34px, 4.35cqw, 49px);
+}
+#nicole h2 {
+  font-size: clamp(27px, 3.2cqw, 34px);
+}
+#nicole h3 {
+  font-size: 25px;
+}
+#nicole p {
+  font-size: 13.6px;
+  line-height: 1.58;
+  color: var(--copy);
+  overflow-wrap: anywhere;
+}
+#nicole button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  text-align: inherit;
+  letter-spacing: normal;
+  box-shadow: none;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background 0.16s ease,
+    color 0.16s ease,
+    filter 0.16s ease;
+}
+#nicole button:focus-visible,
+#nicole textarea:focus-visible {
+  outline: 2px solid var(--pine);
+  outline-offset: 3px;
+}
+#nicole svg {
+  display: block;
+  flex-shrink: 0;
+}
+#nicole .nn-ic {
+  width: 19px;
+  height: 19px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+#nicole .nn-shell {
+  display: grid;
+  grid-template-columns: clamp(167px, 20.2cqw, 215px) minmax(0, 1fr);
+  background: var(--field);
+  border: 1px solid var(--hair);
+  border-radius: calc(var(--r) + 2px);
+  overflow: hidden;
+}
+#nicole .nn-aside {
+  background: var(--paper);
+  border-right: 1px solid var(--hair);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 0 clamp(10px, 1.42cqw, 16px);
+  min-width: 0;
+}
+#nicole .nn-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding-block: 31px 36px;
+  color: var(--pine);
+}
+#nicole .nn-mark > svg {
+  width: 37px;
+  transform: rotate(-13deg);
+  margin: 0 -1px 5px -5px;
+}
+#nicole .nn-mark > span {
+  display: block;
+  text-align: center;
+  font: 600 39px/0.87 var(--book);
+  letter-spacing: -1.6px;
+}
+#nicole .nn-mark small {
+  display: block;
+  font: 800 9px/1 var(--sans);
+  letter-spacing: 0.285em;
+  margin: 8px 0 0 3px;
+}
+#nicole nav {
+  display: grid;
+  gap: 5px;
+}
+#nicole nav button {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  position: relative;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 550;
+  line-height: 1.15;
+  color: var(--copy);
+}
+#nicole nav button .nn-ic {
+  color: var(--pine);
+}
+#nicole nav button[aria-current="page"] {
+  background: var(--selected);
+  color: var(--pine);
+  font-weight: 800;
+}
+#nicole .nn-count {
+  margin-left: auto;
+  background: #bb6136;
+  color: #fffdfa;
+  display: grid;
+  place-items: center;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 30px;
+  font: 700 11px/1 var(--sans);
+}
+#nicole .nn-flora {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  position: relative;
+  min-height: 136px;
+  overflow: hidden;
+  margin: 5px -16px 10px;
+  color: var(--pine);
+}
+#nicole .nn-flora svg {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  max-height: 206px;
+  opacity: 0.63;
+  left: 0;
+  bottom: 0;
+}
+#nicole .nn-self {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 5px 22px 6px;
+  border-top: 1px solid var(--edge);
+}
+#nicole .nn-avatar {
+  display: grid;
+  place-items: center;
+  border-radius: 100%;
+  background: var(--gold);
+  color: var(--spice);
+  height: 40px;
+  width: 40px;
+  flex-shrink: 0;
+  font: 600 23px/1 var(--book);
+}
+#nicole .nn-name {
+  font-weight: 750;
+  font-size: 14px;
+  line-height: 1.3;
+}
+#nicole .nn-name small {
+  display: block;
+  color: var(--quiet);
+  font-size: 11.5px;
+  font-weight: 550;
+  margin-top: 3px;
+}
+#nicole .nn-self svg {
+  width: 18px;
+  margin-left: auto;
+  color: var(--quiet);
+}
+#nicole .nn-board {
+  padding: clamp(17px, 2.45cqw, 30px);
+  min-width: 0;
+}
+#nicole .nn-hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  min-height: clamp(205px, 24.5cqw, 266px);
+  padding: clamp(21px, 3.3cqw, 40px);
+  border-radius: var(--r);
+  overflow: hidden;
+  color: #28391d;
+  background: #f8efd9;
+}
+#nicole .nn-hero:before,
+#nicole .nn-hero:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+#nicole .nn-hero:before {
+  background: var(--hero) 50% 49% / cover no-repeat;
+}
+#nicole .nn-hero:after {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 249, 230, 0.72) 0%,
+    rgba(255, 247, 228, 0.8) 22%,
+    rgba(255, 246, 226, 0.63) 38%,
+    rgba(255, 246, 226, 0) 57%
+  );
+}
+#nicole .nn-hero h1 {
+  font-size: clamp(39px, 5.25cqw, 57px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.04;
+}
+#nicole .nn-hero em {
+  font-weight: 600;
+  color: #466033;
+}
+#nicole .nn-hero p {
+  margin: 11px 0 21px;
+  max-width: 45%;
+  width: 300px;
+  color: #37422f;
+  font-size: clamp(13px, 1.44cqw, 15px);
+  line-height: 1.5;
+  font-weight: 550;
+}
+#nicole .nn-line {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+#nicole .nn-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 42px;
+  padding: 10px 20px;
+  font: 700 13.2px/1.35 var(--sans);
+  border-radius: 30px;
+  background: var(--pine);
+  color: var(--onpine);
+  text-align: center;
+  max-width: 100%;
+}
+#nicole .nn-cta .nn-ic {
+  width: 17px;
+  height: 17px;
+  stroke-width: 1.9;
+  transition: transform 0.2s ease;
+}
+#nicole .nn-hero .nn-cta {
+  background: #405b31;
+  color: #fffef9;
+}
+#nicole .nn-sub {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--quiet);
+}
+#nicole .nn-hero .nn-sub {
+  color: #565a43;
+}
+#nicole .nn-cta.nn-outline {
+  background: transparent;
+  color: var(--pine);
+  border: 1px solid currentColor;
+}
+#nicole .nn-choice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 25px 0 17px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+#nicole .nn-choices {
+  display: flex;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--hair);
+  padding: 4px;
+  border-radius: 35px;
+  gap: 3px;
+}
+#nicole .nn-choices button {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.25;
+  color: var(--copy);
+  padding: 9px 16px;
+  min-height: 36px;
+  border-radius: 30px;
+  white-space: nowrap;
+  flex: 1 0 auto;
+}
+#nicole .nn-choices .nn-ic {
+  width: 17px;
+  height: 17px;
+}
+#nicole .nn-choices button[aria-pressed="true"] {
+  background: var(--pine);
+  color: var(--onpine);
+  font-weight: 750;
+}
+#nicole .nn-offers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+#nicole .nn-offer {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: var(--sage);
+  border-radius: var(--r);
+  padding: clamp(18px, 2.4cqw, 28px);
+}
+#nicole .nn-peach {
+  background: var(--linen);
+}
+#nicole .nn-art {
+  position: absolute;
+  right: -5px;
+  top: -3px;
+  width: 38%;
+  max-width: 158px;
+  z-index: -1;
+}
+#nicole .nn-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font: 800 10.5px/1.5 var(--sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--pine);
+}
+#nicole .nn-label .nn-ic {
+  width: 16px;
+  height: 16px;
+  stroke-width: 1.9;
+}
+#nicole .nn-peach .nn-label {
+  color: var(--spice);
+}
+#nicole .nn-offer h2 {
+  margin: 16px 0 6px;
+  font-size: clamp(26px, 3.25cqw, 36px);
+  font-weight: 600;
+}
+#nicole .nn-offer .nn-money {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  color: var(--copy);
+  font-size: 13px;
+}
+#nicole .nn-money b {
+  font: 650 22px/1.4 var(--sans);
+  letter-spacing: -0.045em;
+  color: var(--ink);
+}
+#nicole .nn-offer p {
+  margin: 14px 0 21px;
+  font-weight: 520;
+  flex: 1;
+  font-size: 13.5px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+#nicole .nn-offer .nn-cta {
+  width: 100%;
+}
+#nicole .nn-offer .nn-outline {
+  color: var(--spice);
+  border-color: color-mix(in srgb, var(--spice) 67%, transparent);
+}
+#nicole .nn-letter {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  margin-top: 19px;
+  padding: 12px 5px 0;
+  border-top: 1px solid var(--hair);
+  color: var(--ink);
+}
+#nicole .nn-letter > .nn-ic {
+  margin-left: auto;
+  width: 20px;
+  color: var(--pine);
+}
+#nicole .nn-letter .nn-summary {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+  font-size: 13px;
+}
+#nicole .nn-letter .nn-summary span {
+  font-size: 13px;
+  color: var(--quiet);
+  line-height: 1.45;
+}
+#nicole .nn-seal {
+  font: 600 italic 28px/1 var(--book);
+  height: 40px;
+  width: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--sage);
+  color: var(--pine);
+  flex-shrink: 0;
+}
+#nicole .nn-back,
+#nicole .nn-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 32px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--pine);
+}
+#nicole .nn-back {
+  margin-bottom: 18px;
+  color: var(--quiet);
+}
+#nicole .nn-back .nn-ic {
+  width: 16px;
+}
+#nicole .nn-title {
+  margin: 0 0 22px;
+}
+#nicole .nn-title .nn-label {
+  margin-bottom: 9px;
+}
+#nicole .nn-title p {
+  margin-top: 9px;
+  max-width: 510px;
+}
+#nicole .nn-box {
+  padding: clamp(17px, 2.7cqw, 30px);
+  border-radius: var(--r);
+  background: var(--paper);
+  margin: 15px 0;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+#nicole .nn-box.nn-tint {
+  background: var(--sage);
+}
+#nicole .nn-box.nn-warm {
+  background: var(--linen);
+}
+#nicole .nn-box h2 {
+  margin: 6px 0 12px;
+}
+#nicole .nn-box p {
+  margin: 8px 0 13px;
+}
+#nicole .nn-box .nn-cta {
+  margin-top: 10px;
+}
+#nicole .nn-box .nn-art {
+  width: 29%;
+  max-width: 191px;
+}
+#nicole .nn-box .nn-maincopy {
+  max-width: 75%;
+}
+#nicole .nn-bullets {
+  display: grid;
+  gap: 11px;
+  margin: 17px 0 21px;
+  list-style: none;
+}
+#nicole .nn-bullets li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  line-height: 1.5;
+  font-size: 14px;
+}
+#nicole .nn-bullets .nn-ic {
+  margin-top: 1px;
+  color: var(--pine);
+}
+#nicole .nn-rule {
+  height: 1px;
+  background: color-mix(in srgb, var(--copy) 16%, transparent);
+  margin: 18px 0;
+}
+#nicole .nn-question {
+  border: none;
+  min-width: 0;
+  margin: 21px 0 0;
+}
+#nicole .nn-question legend,
+#nicole .nn-caption {
+  padding: 0;
+  font: 700 14px/1.45 var(--sans);
+  display: block;
+  margin-bottom: 10px;
+}
+#nicole .nn-answers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+#nicole .nn-answers label {
+  padding: 10px 13px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  border: 1px solid var(--edge);
+  background: var(--pure);
+  border-radius: 13px;
+}
+#nicole .nn-answers label:has(input:checked) {
+  background: var(--sage);
+  border-color: var(--pine);
+  color: var(--pine);
+}
+#nicole input[type="radio"] {
+  appearance: auto;
+  margin: 0;
+  accent-color: var(--pine);
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+#nicole textarea {
+  display: block;
+  width: 100%;
+  color: var(--ink);
+  background: var(--pure);
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  min-height: 74px;
+  padding: 12px;
+  resize: vertical;
+  font: 500 14px/1.5 var(--sans);
+  margin-bottom: 12px;
+}
+#nicole .nn-chat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 12px 0 18px;
+}
+#nicole .nn-bubble {
+  position: relative;
+  background: var(--sage);
+  color: var(--copy);
+  padding: 15px 19px;
+  border-radius: 3px 20px 20px 20px;
+  max-width: 85%;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  line-height: 1.57;
+  white-space: pre-line;
+}
+#nicole .nn-bubble b {
+  display: block;
+  font-size: 12px;
+  color: var(--pine);
+  margin-bottom: 6px;
+}
+#nicole .nn-bubble .nn-link {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 7px;
+}
+#nicole .nn-bubble.nn-mine {
+  background: var(--linen);
+  border-radius: 20px 3px 20px 20px;
+  align-self: flex-end;
+}
+#nicole .nn-chat .nn-cta {
+  padding: 9px 15px;
+  border-color: var(--edge);
+  font-size: 12.5px;
+}
+#nicole .nn-chat .nn-line {
+  gap: 7px;
+}
+#nicole .nn-piece {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 16px;
+  background: var(--paper);
+  border-radius: 16px;
+  padding: 13px;
+  margin: 12px 0;
+}
+#nicole .nn-thumb {
+  width: 96px;
+  aspect-ratio: 1;
+  border-radius: 12px;
+  flex-shrink: 0;
+  background: var(--berry) center/cover;
+}
+#nicole .nn-thumb.nn-papaya {
+  background: var(--hero) 80% center/cover;
+}
+#nicole .nn-piece strong {
+  display: block;
+  font: 600 25px/1.1 var(--book);
+  letter-spacing: -0.018em;
+  margin: 4px 0 6px;
+}
+#nicole .nn-piece > .nn-ic {
+  margin-left: auto;
+  margin-right: 6px;
+}
+#nicole .nn-week {
+  display: grid;
+  margin: 10px 0 15px;
+}
+#nicole .nn-week section {
+  border-bottom: 1px solid var(--edge);
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 12px;
+  padding: 11px 0;
+  font-size: 13.5px;
+}
+#nicole .nn-week b {
+  color: var(--pine);
+}
+#nicole .nn-week strong {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 3px;
+}
+#nicole .nn-space {
+  margin: 22px 0 10px;
+}
+#nicole .nn-spread {
+  justify-content: space-between;
+}
+#nicole .nn-notice {
+  margin: 14px 0 4px;
+  font-size: 12px;
+  color: var(--quiet);
+}
+#nicole .nn-welcome {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 9px;
+}
+#nicole .nn-welcome .nn-seal {
+  width: 50px;
+  height: 50px;
+  font-size: 34px;
+}
+@media (hover: hover) {
+  #nicole nav button:hover,
+  #nicole .nn-choices button:not([aria-pressed="true"]):hover,
+  #nicole .nn-piece:hover {
+    background: var(--selected);
+  }
+  #nicole .nn-cta:hover {
+    filter: brightness(0.91);
+  }
+  #nicole .nn-cta.nn-outline:hover {
+    background: color-mix(in srgb, var(--pure) 42%, transparent);
+  }
+  #nicole .nn-cta:hover .nn-ic {
+    transform: translateX(3px);
+  }
+  #nicole :is(.nn-link, .nn-back, .nn-letter):hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+@container (max-width:890px) {
+  #nicole .nn-shell {
+    grid-template-columns: 168px minmax(0, 1fr);
+  }
+  #nicole .nn-mark > span {
+    font-size: 35px;
+  }
+  #nicole .nn-aside {
+    padding: 0 10px;
+  }
+  #nicole nav button {
+    font-size: 12.3px;
+    gap: 8px;
+    padding: 9px;
+  }
+  #nicole .nn-art {
+    width: 34%;
+  }
+  #nicole .nn-choices button {
+    padding-inline: 11px;
+  }
+  #nicole .nn-offer p {
+    font-size: 13px;
+  }
+  #nicole .nn-offers {
+    gap: 12px;
+  }
+  #nicole .nn-hero p {
+    max-width: 50%;
+  }
+  #nicole .nn-offer .nn-label {
+    font-size: 10px;
+    letter-spacing: 0.095em;
+  }
+  #nicole .nn-hero:after {
+    background: linear-gradient(90deg, #fff5e0bb, #fff5e0d9 35%, transparent 65%);
+  }
+}
+@container (max-width:775px) {
+  #nicole .nn-shell {
+    display: block;
+  }
+  #nicole .nn-aside {
+    border: 0;
+    border-bottom: 1px solid var(--hair);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 15px 10px;
+  }
+  #nicole .nn-mark {
+    padding: 0;
+    justify-self: start;
+    margin-left: 4px;
+  }
+  #nicole .nn-mark > span {
+    font-size: 30px;
+  }
+  #nicole .nn-mark > svg {
+    width: 29px;
+  }
+  #nicole .nn-mark small {
+    font-size: 7.5px;
+    margin-top: 5px;
+  }
+  #nicole .nn-flora {
+    display: none;
+  }
+  #nicole .nn-self {
+    grid-row: 1;
+    grid-column: 2;
+    padding: 0;
+    border: 0;
+  }
+  #nicole .nn-name small {
+    display: none;
+  }
+  #nicole nav {
+    display: flex;
+    grid-column: 1/-1;
+    gap: 2px;
+    justify-content: space-between;
+    min-width: 0;
+  }
+  #nicole nav button {
+    justify-content: center;
+    flex: 1 1 auto;
+    padding: 10px 7px;
+    min-height: 40px;
+    gap: 6px;
+  }
+  #nicole .nn-count {
+    margin: 0;
+  }
+  #nicole .nn-offer h2 {
+    font-size: 29px;
+  }
+  #nicole .nn-art {
+    width: 37%;
+  }
+  #nicole .nn-hero h1 {
+    font-size: 43px;
+  }
+}
+@container (max-width:660px) {
+  #nicole nav button {
+    flex-direction: column;
+    flex: 1 1 0;
+    font-size: 11.5px;
+    padding: 8px 2px 6px;
+    min-width: 0;
+  }
+  #nicole .nn-count {
+    position: absolute;
+    right: calc(50% - 23px);
+    top: 1px;
+    height: 15px;
+    min-width: 15px;
+    font-size: 10px;
+  }
+  #nicole .nn-choices button {
+    padding-inline: 10px;
+  }
+  #nicole .nn-offer h2 {
+    font-size: 26px;
+  }
+  #nicole .nn-art {
+    width: 32%;
+  }
+  #nicole .nn-hero:after {
+    background: linear-gradient(90deg, #fff5e0be, #fff5e0d9 34%, transparent 72%);
+  }
+  #nicole .nn-hero p {
+    max-width: 57%;
+  }
+  #nicole .nn-hero h1 {
+    font-size: 39px;
+  }
+  #nicole .nn-hero .nn-sub {
+    display: none;
+  }
+}
+@container (max-width:555px) {
+  #nicole .nn-aside {
+    padding: 13px 10px 8px;
+    gap: 10px;
+  }
+  #nicole .nn-name,
+  #nicole .nn-self > svg {
+    display: none;
+  }
+  #nicole nav button {
+    font-size: clamp(9.5px, 2.85cqw, 11.5px);
+  }
+  #nicole .nn-avatar {
+    width: 36px;
+    height: 36px;
+  }
+  #nicole .nn-board {
+    padding: 13px;
+  }
+  #nicole .nn-hero {
+    min-height: 204px;
+    padding: 22px 18px;
+  }
+  #nicole .nn-hero h1 {
+    font-size: clamp(30px, 8.75cqw, 40px);
+  }
+  #nicole .nn-hero p {
+    font-size: 13px;
+    max-width: 67%;
+    margin: 11px 0 16px;
+  }
+  #nicole .nn-hero:before {
+    background-position: 49% 50%;
+  }
+  #nicole .nn-hero:after {
+    background: linear-gradient(95deg, #fff2ddf5 4%, #fff5e0eb 31%, #fff5e0be 53%, transparent 82%);
+  }
+  #nicole .nn-cta {
+    font-size: 13px;
+    gap: 10px;
+    padding-inline: 16px;
+  }
+  #nicole .nn-choice {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    margin: 20px 0 14px;
+  }
+  #nicole .nn-choices {
+    width: 100%;
+    justify-content: stretch;
+    gap: 1px;
+  }
+  #nicole .nn-choices button {
+    font-size: 13px;
+    padding: 10px 8px;
+    gap: 6px;
+  }
+  #nicole .nn-offers {
+    grid-template-columns: 1fr;
+  }
+  #nicole .nn-offer {
+    padding: 21px;
+  }
+  #nicole .nn-offer h2 {
+    font-size: 30px;
+    margin-top: 14px;
+  }
+  #nicole .nn-offer p {
+    margin: 12px 0 16px;
+    font-size: 13.5px;
+  }
+  #nicole .nn-art {
+    width: 36%;
+    max-width: 127px;
+  }
+  #nicole .nn-offer .nn-cta {
+    min-height: 44px;
+  }
+  #nicole .nn-box .nn-art {
+    max-width: 87px;
+  }
+  #nicole .nn-box .nn-maincopy {
+    max-width: 100%;
+  }
+  #nicole .nn-box .nn-maincopy h2 {
+    width: 78%;
+  }
+  #nicole .nn-piece {
+    gap: 10px;
+  }
+  #nicole .nn-piece strong {
+    font-size: 22px;
+  }
+  #nicole .nn-piece .nn-thumb {
+    width: 20%;
+    aspect-ratio: 3/4;
+  }
+  #nicole .nn-piece > .nn-ic {
+    margin-right: 0;
+  }
+  #nicole .nn-week section {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  #nicole .nn-bubble {
+    max-width: 96%;
+  }
+  #nicole .nn-bubble .nn-link {
+    text-align: left;
+  }
+  #nicole .nn-line {
+    gap: 9px;
+  }
+  #nicole .nn-title {
+    margin-bottom: 15px;
+  }
+  #nicole .nn-answers label {
+    width: 100%;
+  }
+  #nicole .nn-letter {
+    gap: 9px;
+  }
+  #nicole .nn-letter .nn-summary span {
+    font-size: 12px;
+  }
+}
+@container (max-width:370px) {
+  #nicole .nn-aside {
+    padding-inline: 4px;
+  }
+  #nicole .nn-board {
+    padding: 10px;
+  }
+  #nicole .nn-offer {
+    padding: 17px;
+  }
+  #nicole .nn-choices button {
+    min-width: 0;
+    padding-inline: 5px;
+    font-size: 12px;
+    gap: 4px;
+  }
+  #nicole .nn-offer h2 {
+    font-size: 26px;
+  }
+  #nicole .nn-hero p {
+    max-width: 79%;
+  }
+  #nicole .nn-hero:after {
+    background: linear-gradient(90deg, #fff2ddf5 0%, #fff5e0eb 42%, #fff5e0be 60%, transparent 96%);
+  }
+  #nicole .nn-label {
+    font-size: 9.5px;
+  }
+}
+@media (pointer: coarse) {
+  #nicole :is(.nn-cta, .nn-link, .nn-back, .nn-choices button, .nn-self, .nn-mark, .nn-answers label) {
+    min-height: 44px;
+  }
+  #nicole textarea {
+    font-size: 16px;
+  }
+}
+@container (max-width:305px) {
+  #nicole nav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  #nicole .nn-choices {
+    flex-wrap: wrap;
+    border-radius: 20px;
+  }
+  #nicole .nn-choices button {
+    white-space: normal;
+  }
+  #nicole .nn-offer h2 {
+    max-width: 76%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #nicole button,
+  #nicole .nn-cta .nn-ic {
+    transition: none;
+  }
+  #nicole .nn-cta:hover .nn-ic {
+    transform: none;
+  }
+}

@@ -1,0 +1,1021 @@
+@font-face {
+  font-family: nnScript;
+  src: url("../../assets/fonts/caveat-cyrillic.woff2") format("woff2");
+  font-weight: 300 800;
+  font-display: swap;
+}
+#nicole[data-view="personal"] {
+  --breakfast: url("../../assets/photos/papaya.webp");
+  --fresh: url("../../assets/photos/mango.webp");
+  --basket: url("../../assets/photos/market.webp");
+  --lilac: #f0ebf4;
+  --plum: #735184;
+  --writer: nnScript, "Segoe Print", cursive;
+}
+@media (prefers-color-scheme: dark) {
+  #nicole[data-view="personal"] {
+    --lilac: #41364a;
+    --plum: #e6ceee;
+  }
+}
+
+#nicole[data-view="personal"] .rp-between,
+#nicole[data-view="personal"] .rp-listhead,
+#nicole[data-view="personal"] .rp-across {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+#nicole[data-view="personal"] .rp-between,
+#nicole[data-view="personal"] .rp-listhead {
+  justify-content: space-between;
+}
+#nicole[data-view="personal"] .rp-between h1 {
+  font-size: clamp(34px, 4.1cqw, 46px);
+  line-height: 1.04;
+  letter-spacing: -0.04em;
+}
+#nicole[data-view="personal"] .rp-between h1 em {
+  color: var(--pine);
+}
+#nicole[data-view="personal"] .rp-paid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 34px;
+  background: var(--sage);
+  border-radius: 24px;
+  color: var(--pine);
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  padding: 8px 13px;
+}
+#nicole[data-view="personal"] .rp-paid .nn-ic {
+  width: 16px;
+  height: 16px;
+}
+#nicole[data-view="personal"] .rp-steps {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin: 17px 0 19px;
+}
+#nicole[data-view="personal"] .rp-steps button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 3px 0;
+  min-height: 35px;
+  font-size: 12.5px;
+  font-weight: 650;
+  color: var(--quiet);
+  border-radius: 16px;
+}
+#nicole[data-view="personal"] .rp-steps button > span:first-child {
+  width: 25px;
+  height: 25px;
+  background: var(--pure);
+  border: 1px solid var(--edge);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  font: 700 12px/1 var(--sans);
+}
+#nicole[data-view="personal"] .rp-steps .rp-past > span:first-child {
+  background: var(--selected);
+  color: var(--pine);
+  border-color: transparent;
+}
+#nicole[data-view="personal"] .rp-steps .nn-ic {
+  width: 15px;
+  height: 15px;
+  stroke-width: 2.2;
+}
+#nicole[data-view="personal"] .rp-steps button[aria-current="step"] {
+  color: var(--pine);
+  font-weight: 800;
+}
+#nicole[data-view="personal"] .rp-steps button[aria-current="step"] > span:first-child {
+  background: var(--pine);
+  color: var(--onpine);
+  border-color: transparent;
+}
+#nicole[data-view="personal"] .rp-steps .rp-track {
+  flex: 1;
+  background: var(--edge);
+  height: 1px;
+  min-width: 8px;
+}
+#nicole[data-view="personal"] .rp-steps .rp-track.active {
+  background: color-mix(in srgb, var(--pine) 55%, transparent);
+}
+#nicole[data-view="personal"] .rp-letter {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--r);
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: 1.82fr 1fr;
+  gap: 4%;
+  align-items: center;
+  padding: clamp(21px, 2.9cqw, 35px);
+  background: linear-gradient(115deg, #fcf3df 0%, #fbf1dc 59%, #f2e2bc 100%);
+  color: #293a21;
+}
+#nicole[data-view="personal"] .rp-letter:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -3;
+  background:
+    radial-gradient(ellipse at 38% 42%, #fffaf0, transparent 71%),
+    linear-gradient(44deg, #ebd6b96b, transparent 31%);
+}
+#nicole[data-view="personal"] .rp-grain {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.09;
+  z-index: -2;
+  pointer-events: none;
+}
+#nicole[data-view="personal"] .rp-letter .nn-label {
+  color: #78512f;
+  gap: 8px;
+  line-height: 1.2;
+}
+#nicole[data-view="personal"] .rp-letter .nn-label .nn-ic {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.6;
+}
+#nicole[data-view="personal"] .rp-letter h2 {
+  color: #303f26;
+  letter-spacing: -0.035em;
+  font-weight: 600;
+  line-height: 1.03;
+  font-size: clamp(31px, 3.8cqw, 42px);
+  margin: 13px 0 11px;
+}
+#nicole[data-view="personal"] .rp-letter p {
+  color: #424332;
+  font-size: clamp(13px, 1.35cqw, 15px);
+  line-height: 1.6;
+  font-weight: 500;
+  max-width: 455px;
+  text-wrap: pretty;
+}
+#nicole[data-view="personal"] .rp-ink {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transform: rotate(-4deg);
+  font: 500 35px/1.05 var(--writer);
+  color: #476238;
+  margin: 10px 0 0 -2px;
+}
+#nicole[data-view="personal"] .rp-ink svg {
+  width: 29px;
+  height: 26px;
+  margin-top: 3px;
+}
+#nicole[data-view="personal"] .rp-photo {
+  position: relative;
+  margin: 0 auto;
+  width: 91%;
+  max-width: 232px;
+  transform: rotate(5deg);
+  background: #fffef8;
+  padding: 8px 8px 10px;
+  box-shadow:
+    0 10px 20px -7px #805e333d,
+    0 1px 5px #6c421a20;
+}
+#nicole[data-view="personal"] .rp-photo:before {
+  content: "";
+  position: absolute;
+  top: -11px;
+  height: 24px;
+  width: 50%;
+  left: 25%;
+  transform: rotate(-12deg);
+  z-index: 2;
+  background: repeating-linear-gradient(90deg, #d2b2791c 0 2px, #e6c7953d 3px 4px), #ddbf89b0;
+  clip-path: polygon(
+    0 0,
+    100% 1%,
+    98% 20%,
+    100% 34%,
+    97.5% 57%,
+    100% 70%,
+    98% 84%,
+    100% 99%,
+    0 100%,
+    2% 83%,
+    0 65%,
+    2% 47%,
+    0 33%,
+    1.5% 21%
+  );
+}
+#nicole[data-view="personal"] .rp-photo .rp-snap {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.25;
+  background: var(--breakfast) 50% 50% / cover;
+}
+#nicole[data-view="personal"] .rp-photo figcaption {
+  font: 500 clamp(20px, 2.35cqw, 26px)/1 var(--writer);
+  color: #465739;
+  text-align: center;
+  margin: 5px 0 0;
+}
+#nicole[data-view="personal"] .rp-leaves {
+  position: absolute;
+  width: 25%;
+  height: auto;
+  bottom: -6%;
+  right: -2.7%;
+  z-index: -1;
+  transform: rotate(-18deg);
+  color: #536134;
+}
+#nicole[data-view="personal"] .rp-leaves.rp-top {
+  top: -16%;
+  right: 21%;
+  bottom: auto;
+  width: 20%;
+  transform: rotate(138deg);
+  opacity: 0.63;
+}
+#nicole[data-view="personal"] .rp-listhead {
+  margin: 21px 0 13px;
+  gap: 8px;
+}
+#nicole[data-view="personal"] .rp-listhead h2 {
+  font-size: clamp(26px, 3cqw, 33px);
+}
+#nicole[data-view="personal"] .rp-listhead .nn-link {
+  font-size: 12.7px;
+  gap: 7px;
+}
+#nicole[data-view="personal"] .rp-listhead .nn-ic {
+  width: 17px;
+  height: 17px;
+}
+#nicole[data-view="personal"] .rp-meals {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+#nicole[data-view="personal"] .rp-meal {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  position: relative;
+  border-radius: calc(var(--r) - 3px);
+  background: var(--sage);
+  color: var(--pine);
+  padding: clamp(14px, 1.85cqw, 20px);
+}
+#nicole[data-view="personal"] .rp-meal.rp-c1 {
+  background: var(--lilac);
+  color: var(--plum);
+}
+#nicole[data-view="personal"] .rp-meal.rp-c2 {
+  background: var(--linen);
+  color: var(--spice);
+}
+#nicole[data-view="personal"] .rp-meal .rp-kind {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font: 800 10.5px/1.3 var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.085em;
+}
+#nicole[data-view="personal"] .rp-kind .nn-ic {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.75;
+}
+#nicole[data-view="personal"] .rp-meal strong {
+  font: 650 clamp(20px, 2.45cqw, 28px)/1.07 var(--book);
+  letter-spacing: -0.035em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+#nicole[data-view="personal"] .rp-meal small {
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 2px;
+  line-height: 1.35;
+}
+#nicole[data-view="personal"] .rp-meal small .nn-ic {
+  width: 17px;
+  height: 17px;
+}
+#nicole[data-view="personal"] .rp-help {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 0 0;
+  border-top: 1px solid var(--hair);
+  margin: 21px 0 0;
+}
+#nicole[data-view="personal"] .rp-help > div {
+  display: grid;
+  gap: 3px;
+  flex: 1;
+}
+#nicole[data-view="personal"] .rp-help b {
+  font-size: 14px;
+  font-weight: 750;
+}
+#nicole[data-view="personal"] .rp-help p {
+  font-size: 12.6px;
+  color: var(--quiet);
+}
+#nicole[data-view="personal"] .rp-help .nn-seal {
+  width: 46px;
+  height: 46px;
+  font-size: 31px;
+}
+#nicole[data-view="personal"] .rp-note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0 0;
+  font-size: 13px;
+  line-height: 1.55;
+  border-radius: 15px;
+  padding: 13px 16px;
+  font-weight: 550;
+  color: var(--pine);
+  background: var(--sage);
+}
+#nicole[data-view="personal"] .rp-note .nn-ic {
+  align-self: flex-start;
+  margin-top: 1px;
+}
+#nicole[data-view="personal"] .rp-note b {
+  font-weight: 750;
+}
+#nicole[data-view="personal"] .rp-form {
+  border-radius: var(--r);
+  border: 1px solid var(--hair);
+  background: var(--pure);
+  padding: clamp(16px, 2.4cqw, 28px);
+}
+#nicole[data-view="personal"] .rp-form h2 {
+  margin-bottom: 8px;
+}
+#nicole[data-view="personal"] .rp-form .nn-question {
+  margin: 17px 0 8px;
+}
+#nicole[data-view="personal"] .rp-form .nn-answers label {
+  padding: 9px 14px;
+  min-height: 37px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  width: auto;
+}
+#nicole[data-view="personal"] .rp-form .nn-answers input {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  accent-color: var(--pine);
+  margin: 0;
+  appearance: auto;
+}
+#nicole[data-view="personal"] .rp-form .nn-answers label:has(input:checked) {
+  font-weight: 700;
+}
+#nicole[data-view="personal"] .rp-form .rp-checkdays {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+#nicole[data-view="personal"] .rp-form .rp-checkdays label {
+  flex: 0 1 auto;
+  padding-inline: 14px;
+  gap: 7px;
+}
+#nicole[data-view="personal"] .rp-actionbox {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+#nicole[data-view="personal"] .rp-actionbox p {
+  font-size: 12.5px;
+  flex: 1;
+  min-width: 175px;
+}
+#nicole[data-view="personal"] .rp-quote {
+  border-left: 2px solid var(--edge);
+  padding: 2px 0 2px 16px;
+  margin: 15px 0;
+  font-size: 14px;
+  color: var(--copy);
+  line-height: 1.65;
+}
+#nicole[data-view="personal"] .rp-form textarea {
+  min-height: 66px;
+}
+#nicole[data-view="personal"] .rp-qtitle {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+#nicole[data-view="personal"] .rp-qtitle .nn-seal {
+  background: var(--selected);
+}
+#nicole[data-view="personal"] .rp-qtitle h2 {
+  font-size: 27px;
+}
+#nicole[data-view="personal"] .rp-qtitle small {
+  font-size: 12px;
+  color: var(--quiet);
+  font-weight: 600;
+}
+#nicole[data-view="personal"] .rp-questions {
+  margin: 11px 0 0;
+  display: grid;
+  gap: 8px;
+}
+#nicole[data-view="personal"] .rp-questions button {
+  font-size: 13.6px;
+  font-weight: 600;
+  padding: 12px 15px;
+  border: 1px solid var(--edge);
+  background: var(--pure);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 13px;
+  color: var(--pine);
+  border-radius: 14px;
+  line-height: 1.45;
+}
+#nicole[data-view="personal"] .rp-questions button .nn-ic {
+  width: 17px;
+  height: 17px;
+}
+#nicole[data-view="personal"] .nn-bubble {
+  font-size: 13.7px;
+  max-width: 90%;
+}
+#nicole[data-view="personal"] .nn-bubble .nn-sub {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+#nicole[data-view="personal"] .rp-material {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 14px;
+  min-height: 70px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--hair);
+}
+#nicole[data-view="personal"] .rp-material > span:first-child {
+  background: var(--paper);
+  color: var(--pine);
+  display: grid;
+  place-items: center;
+  height: 49px;
+  width: 49px;
+  border-radius: 14px;
+  flex-shrink: 0;
+}
+#nicole[data-view="personal"] .rp-material > span:nth-child(2) {
+  flex: 1;
+  display: grid;
+  gap: 4px;
+}
+#nicole[data-view="personal"] .rp-material strong {
+  font-size: 14px;
+  line-height: 1.4;
+}
+#nicole[data-view="personal"] .rp-material .nn-sub {
+  font-size: 12.4px;
+  font-weight: 500;
+}
+#nicole[data-view="personal"] .rp-material .nn-ic {
+  color: var(--pine);
+}
+#nicole[data-view="personal"] .rp-figure {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  padding: clamp(15px, 2.2cqw, 25px);
+  background: var(--sage);
+  border-radius: var(--r);
+  margin-bottom: 18px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+#nicole[data-view="personal"] .rp-figure.rp-c1 {
+  background: var(--lilac);
+}
+#nicole[data-view="personal"] .rp-figure.rp-c2 {
+  background: var(--linen);
+}
+#nicole[data-view="personal"] .rp-figure .nn-art {
+  max-width: 160px;
+  width: 28%;
+}
+#nicole[data-view="personal"] .rp-figure > div {
+  flex: 1;
+  align-self: center;
+}
+#nicole[data-view="personal"] .rp-figure h2 {
+  margin: 10px 0;
+}
+#nicole[data-view="personal"] .rp-figure p {
+  font-size: 13.7px;
+}
+#nicole[data-view="personal"] .rp-thumb {
+  display: block;
+  width: 26%;
+  max-width: 170px;
+  aspect-ratio: 1.2;
+  border-radius: 12px;
+  background: var(--breakfast) center/cover;
+  flex-shrink: 0;
+}
+#nicole[data-view="personal"] .rp-c2 .rp-thumb {
+  background-image: var(--fresh);
+}
+#nicole[data-view="personal"] .rp-shopping {
+  background-image: var(--basket);
+}
+#nicole[data-view="personal"] .rp-detail {
+  margin: 16px 0 19px;
+}
+#nicole[data-view="personal"] .rp-detail h3 {
+  margin: 0 0 7px;
+  font-size: 25px;
+}
+#nicole[data-view="personal"] .rp-detail p {
+  line-height: 1.65;
+}
+#nicole[data-view="personal"] .rp-mini {
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: var(--paper);
+  margin: 16px 0 19px;
+}
+#nicole[data-view="personal"] .rp-mini p {
+  margin-top: 5px;
+  line-height: 1.55;
+}
+#nicole[data-view="personal"] .rp-edit {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--pine);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#nicole[data-view="personal"] .rp-mini .nn-link {
+  margin-top: 8px;
+  font-size: 12.4px;
+}
+#nicole[data-view="personal"] .rp-tiny {
+  display: none;
+}
+#nicole[data-view="personal"] .rp-form + .nn-notice {
+  margin: 13px 0 0;
+}
+#nicole[data-view="personal"] .rp-day .nn-sub {
+  line-height: 1.5;
+}
+#nicole[data-view="personal"] .rp-day > span:first-child {
+  background: var(--sage);
+  color: var(--pine);
+  font-size: 14px;
+  font-weight: 750;
+}
+#nicole[data-view="personal"] .rp-day.rp-work > span:first-child {
+  background: var(--lilac);
+  color: var(--plum);
+}
+#nicole[data-view="personal"] .rp-checks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 20px;
+  margin: 18px 0;
+}
+#nicole[data-view="personal"] .rp-checks label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid var(--hair);
+  min-height: 49px;
+  padding: 10px 0;
+  font-size: 13px;
+}
+#nicole[data-view="personal"] .rp-checks label:has(input:checked) {
+  text-decoration: line-through;
+  color: var(--quiet);
+}
+#nicole[data-view="personal"] .rp-checks input {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--pine);
+  margin: 0;
+  flex-shrink: 0;
+}
+#nicole[data-view="personal"] .rp-checks label span {
+  flex: 1;
+}
+#nicole[data-view="personal"] .rp-checks b {
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+#nicole[data-view="personal"] .rp-navbuttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 16px 0;
+}
+@media (hover: hover) {
+  #nicole[data-view="personal"] .rp-paid:hover,
+  #nicole[data-view="personal"] .rp-questions button:hover {
+    background: var(--selected);
+  }
+  #nicole[data-view="personal"] .rp-meal:hover {
+    filter: brightness(0.965);
+  }
+  #nicole[data-view="personal"] .rp-meal:hover .nn-ic:last-child {
+    transform: translateX(2px);
+  }
+  #nicole[data-view="personal"] .rp-steps button:hover,
+  #nicole[data-view="personal"] .rp-material:hover strong {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+@container (max-width:900px) {
+  #nicole[data-view="personal"] .rp-steps {
+    margin: 13px 0 15px;
+    gap: 7px;
+  }
+  #nicole[data-view="personal"] .rp-steps button {
+    font-size: 12px;
+    gap: 6px;
+  }
+  #nicole[data-view="personal"] .rp-letter {
+    grid-template-columns: 1.9fr 1fr;
+    gap: 2.5%;
+  }
+  #nicole[data-view="personal"] .rp-photo {
+    width: 95%;
+    padding: 7px;
+  }
+  #nicole[data-view="personal"] .rp-photo figcaption {
+    font-size: 19px;
+  }
+  #nicole[data-view="personal"] .rp-kind .nn-ic {
+    width: 16px;
+    height: 16px;
+  }
+  #nicole[data-view="personal"] .rp-meals {
+    gap: 10px;
+  }
+  #nicole[data-view="personal"] .rp-meal {
+    padding: 14px 12px;
+    gap: 10px;
+  }
+  #nicole[data-view="personal"] .rp-meal strong {
+    font-size: 21px;
+  }
+  #nicole[data-view="personal"] .rp-meal .rp-kind {
+    font-size: 10px;
+  }
+  #nicole[data-view="personal"] .rp-ink {
+    font-size: 31px;
+  }
+  #nicole[data-view="personal"] .rp-letter h2 {
+    font-size: 31px;
+  }
+  #nicole[data-view="personal"] .rp-help {
+    gap: 12px;
+  }
+  #nicole[data-view="personal"] .rp-help .nn-cta {
+    font-size: 12.6px;
+    padding-inline: 15px;
+    gap: 9px;
+  }
+}
+@container (max-width:660px) {
+  #nicole[data-view="personal"] .rp-steps button {
+    font-size: 11.5px;
+  }
+  #nicole[data-view="personal"] .rp-steps .rp-track {
+    min-width: 4px;
+  }
+  #nicole[data-view="personal"] .rp-meal strong {
+    font-size: 20px;
+  }
+  #nicole[data-view="personal"] .rp-help .nn-seal {
+    display: none;
+  }
+  #nicole[data-view="personal"] .rp-letter {
+    padding: 19px;
+  }
+  #nicole[data-view="personal"] .rp-letter h2 {
+    font-size: 29px;
+  }
+  #nicole[data-view="personal"] .rp-letter p {
+    font-size: 13px;
+  }
+}
+@container (max-width:555px) {
+  #nicole[data-view="personal"] .rp-tiny {
+    display: inline;
+  }
+  #nicole[data-view="personal"] .rp-wide {
+    display: none;
+  }
+  #nicole[data-view="personal"] .rp-between h1 {
+    font-size: clamp(28px, 7.8cqw, 35px);
+  }
+  #nicole[data-view="personal"] .rp-between {
+    gap: 6px;
+  }
+  #nicole[data-view="personal"] .rp-paid {
+    padding: 7px 10px;
+    font-size: 11.5px;
+    gap: 4px;
+  }
+  #nicole[data-view="personal"] .rp-steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+    position: relative;
+    margin: 13px -4px 15px;
+  }
+  #nicole[data-view="personal"] .rp-steps:before {
+    content: "";
+    height: 1px;
+    background: var(--edge);
+    position: absolute;
+    left: 12%;
+    right: 12%;
+    top: 16px;
+  }
+  #nicole[data-view="personal"] .rp-steps .rp-track {
+    display: none;
+  }
+  #nicole[data-view="personal"] .rp-steps button {
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.25;
+    position: relative;
+    font-size: clamp(10.8px, 2.9cqw, 12px);
+    min-width: 0;
+  }
+  #nicole[data-view="personal"] .rp-steps button > span:first-child {
+    box-shadow: 0 0 0 4px var(--field);
+  }
+  #nicole[data-view="personal"] .rp-letter {
+    display: block;
+    padding: 18px 16px;
+  }
+  #nicole[data-view="personal"] .rp-letter .nn-label {
+    font-size: 9.6px;
+  }
+  #nicole[data-view="personal"] .rp-letter p {
+    max-width: none;
+    line-height: 1.55;
+  }
+  #nicole[data-view="personal"] .rp-letter h2 {
+    font-size: clamp(25px, 6.8cqw, 32px);
+    width: 59%;
+    margin: 12px 0 21px;
+    min-height: 57px;
+  }
+  #nicole[data-view="personal"] .rp-letter .rp-photo {
+    position: absolute;
+    top: 17px;
+    right: 5.7%;
+    width: 30%;
+    max-width: 133px;
+    padding: 4px 4px 6px;
+    transform: rotate(6deg);
+  }
+  #nicole[data-view="personal"] .rp-photo .rp-snap {
+    aspect-ratio: 1.35;
+  }
+  #nicole[data-view="personal"] .rp-photo:before {
+    top: -5px;
+    height: 13px;
+  }
+  #nicole[data-view="personal"] .rp-photo figcaption {
+    display: none;
+  }
+  #nicole[data-view="personal"] .rp-leaves {
+    top: -3%;
+    width: 22%;
+    bottom: auto;
+    right: -5%;
+  }
+  #nicole[data-view="personal"] .rp-leaves.rp-top {
+    display: none;
+  }
+  #nicole[data-view="personal"] .rp-ink {
+    font-size: 29px;
+    margin-top: 7px;
+  }
+  #nicole[data-view="personal"] .rp-listhead {
+    margin: 15px 0 9px;
+    gap: 5px;
+  }
+  #nicole[data-view="personal"] .rp-listhead h2 {
+    font-size: clamp(23px, 6.2cqw, 29px);
+  }
+  #nicole[data-view="personal"] .rp-listhead .nn-link {
+    font-size: 12px;
+    gap: 4px;
+  }
+  #nicole[data-view="personal"] .rp-meals {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  #nicole[data-view="personal"] .rp-meal {
+    display: grid;
+    grid-template-columns: 80px minmax(0, 1fr) 24px;
+    align-items: center;
+    gap: 11px;
+    padding: 13px 14px;
+    border-radius: 13px;
+  }
+  #nicole[data-view="personal"] .rp-meal strong {
+    font-size: 21px;
+  }
+  #nicole[data-view="personal"] .rp-meal small {
+    justify-content: end;
+  }
+  #nicole[data-view="personal"] .rp-meal .rp-kind {
+    font-size: 9.5px;
+    gap: 6px;
+  }
+  #nicole[data-view="personal"] .rp-help {
+    flex-wrap: wrap;
+    gap: 11px;
+    margin-top: 16px;
+    padding-top: 15px;
+  }
+  #nicole[data-view="personal"] .rp-help > div {
+    min-width: 100%;
+  }
+  #nicole[data-view="personal"] .rp-help .nn-cta {
+    width: 100%;
+    min-height: 44px;
+  }
+  #nicole[data-view="personal"] .rp-help b,
+  #nicole[data-view="personal"] .rp-help p {
+    font-size: 13px;
+  }
+  #nicole[data-view="personal"] .rp-form {
+    padding: 16px;
+  }
+  #nicole[data-view="personal"] .rp-form .nn-answers label {
+    padding: 10px 11px;
+  }
+  #nicole[data-view="personal"] .rp-form .rp-checkdays {
+    gap: 5px;
+  }
+  #nicole[data-view="personal"] .rp-form .rp-checkdays label {
+    gap: 4px;
+    padding-inline: 8px;
+  }
+  #nicole[data-view="personal"] .rp-form .nn-answers input {
+    width: 14px;
+    height: 14px;
+  }
+  #nicole[data-view="personal"] .rp-actionbox .nn-cta {
+    width: 100%;
+    min-height: 44px;
+  }
+  #nicole[data-view="personal"] .rp-checks {
+    grid-template-columns: 1fr;
+  }
+  #nicole[data-view="personal"] .rp-material {
+    gap: 10px;
+  }
+  #nicole[data-view="personal"] .rp-material > span:first-child {
+    height: 42px;
+    width: 42px;
+  }
+  #nicole[data-view="personal"] .rp-material strong {
+    font-size: 13.5px;
+  }
+  #nicole[data-view="personal"] .rp-figure .nn-art {
+    width: 25%;
+    max-width: 95px;
+  }
+  #nicole[data-view="personal"] .rp-figure h2 {
+    font-size: 26px;
+  }
+  #nicole[data-view="personal"] .rp-figure {
+    display: block;
+  }
+  #nicole[data-view="personal"] .rp-thumb {
+    float: right;
+    width: 30%;
+    margin: 0 0 10px 10px;
+    aspect-ratio: 1;
+  }
+  #nicole[data-view="personal"] .rp-figure.rp-c1 h2 {
+    max-width: 75%;
+  }
+  #nicole[data-view="personal"] .nn-bubble {
+    max-width: 100%;
+  }
+  #nicole[data-view="personal"] .rp-mini {
+    padding: 13px;
+  }
+  #nicole[data-view="personal"] .rp-note {
+    gap: 10px;
+    align-items: flex-start;
+  }
+}
+@container (max-width:385px) {
+  #nicole[data-view="personal"] .rp-meal {
+    grid-template-columns: 73px minmax(0, 1fr) 15px;
+    gap: 8px;
+    padding: 13px 10px;
+  }
+  #nicole[data-view="personal"] .rp-meal strong {
+    font-size: 19px;
+  }
+  #nicole[data-view="personal"] .rp-paid {
+    font-size: 11px;
+    padding-inline: 8px;
+  }
+  #nicole[data-view="personal"] .rp-letter h2 {
+    font-size: 25px;
+  }
+  #nicole[data-view="personal"] .rp-form .rp-checkdays label {
+    padding-inline: 6px;
+    gap: 4px;
+    font-size: 12px;
+  }
+  #nicole[data-view="personal"] .rp-form .nn-answers label {
+    font-size: 12px;
+  }
+  #nicole[data-view="personal"] .rp-form .rp-checkdays {
+    gap: 4px;
+  }
+}
+@media (pointer: coarse) {
+  #nicole[data-view="personal"] .rp-steps button,
+  #nicole[data-view="personal"] .rp-paid,
+  #nicole[data-view="personal"] .rp-listhead .nn-link,
+  #nicole[data-view="personal"] .rp-questions button,
+  #nicole[data-view="personal"] .rp-form .nn-answers label {
+    min-height: 44px;
+  }
+}
+@container (max-width:305px) {
+  #nicole[data-view="personal"] .rp-steps button {
+    font-size: 10px;
+  }
+  #nicole[data-view="personal"] .rp-meal {
+    grid-template-columns: minmax(0, 1fr) 15px;
+  }
+  #nicole[data-view="personal"] .rp-meal .rp-kind {
+    grid-column: span 2;
+  }
+  #nicole[data-view="personal"] .rp-letter .nn-label {
+    max-width: 67%;
+  }
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Личный кабинет · Nicole Naturals</title>
+    <link rel="icon" href="../assets/sprig.svg" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/club.css" />
+    <link rel="stylesheet" href="styles/personal.css" />
+    <link rel="stylesheet" href="styles/demo.css" />
+    <script defer src="src/ui.js"></script>
+    <script defer src="src/start.js"></script>
+    <script defer src="src/club.js"></script>
+    <script defer src="src/personal.js"></script>
+    <script defer src="src/app.js"></script>
+  </head>
+  <body>
+    <header class="demo">
+      <span class="demo-title">Деморежим</span>
+      <nav aria-label="Примеры кабинета">
+        <a data-screen="start" href="#start">Обзор</a>
+        <a data-screen="club" href="#club">Клуб Nicole</a>
+        <a data-screen="personal" href="#personal">Личный разбор</a>
+      </nav>
+      <button type="button" id="restart" aria-label="Начать демонстрацию сначала">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M3 5v6h6M3 11a9 9 0 1 1 2.5 7.5" />
+        </svg>
+        Сначала
+      </button>
+    </header>
+    <div id="nicole" data-view="start" lang="ru" aria-label="Личный кабинет Nicole Naturals">
+      <div class="nn-shell">
+        <aside class="nn-aside">
+          <button type="button" class="nn-mark" data-act="home" aria-label="Nicole Naturals. Главная">
+            <svg viewBox="0 0 52 58" aria-hidden="true" fill="currentColor">
+              <path
+                d="M7.2 55.8c4.1-9 10.1-19.2 16.8-27.3 4-5.3 8-9.4 11.6-12.5 M16 40c5.8-4.1 11.8-6.1 20-7.9M24.2 28.5c2.6-5.7 2.8-11.8 2-17.8M12.5 46.5q1.6-9.1-2.4-18"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-width="1.7"
+              />
+              <path
+                d="M31.4 20.1C33.9 9.5 39.9 5.8 50 2c-2.3 10.1-6.7 17.4-18.6 18.1ZM25.8 24.7c4.3-7.6 3.3-15.9-2.2-22-5.6 10-2.4 15.4 2.2 22ZM11.9 41.8c3.2-10.9 1.2-17.6-7.6-23.9C2 27.1 4.7 35.4 11.9 41.8ZM23.7 35.3c8.8 3.1 17.7 2.2 25.9-5.1-11.9-4.4-18.7-1.6-25.9 5.1ZM11.9 48.8c10.7 4 17.4 2.5 24.8-2.4-9.9-5.3-16.5-3.8-24.8 2.4Z"
+              />
+            </svg>
+            <span>Nicole<small>NATURALS</small></span>
+          </button>
+          <nav aria-label="Разделы кабинета"></nav>
+          <div class="nn-flora" aria-hidden="true"></div>
+          <button type="button" data-act="profile" class="nn-self" aria-label="Профиль Анны">
+            <span class="nn-avatar">А</span><span class="nn-name">Анна<small>Мой профиль</small></span>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="m8 5 5 5-5 5" />
+            </svg>
+          </button>
+        </aside>
+        <main class="nn-board" tabindex="-1"></main>
+      </div>
+    </div>
+
+    <noscript>Включите JavaScript, чтобы открыть пример кабинета.</noscript>
+    <footer>Пример с вымышленными данными. Оплата и переписка имитируются.</footer>
+  </body>
+</html>
